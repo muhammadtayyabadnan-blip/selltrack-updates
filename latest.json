@@ -1,0 +1,21 @@
+{
+  "version": "2.3.0",
+  "date": "2026-12-03",
+  "notes": "Display shelf and Shelf are places of their own now, like Display and Daraz. Each place has its own chip in Stock with its count — point at a chip to see how much stock is there (Rs).\nAny other status — repair, transit, a person's name — means the phone is OUT: it goes into the Mobiles Record by itself (Day Book purchase, Add phone, or when the status is changed).\nSettings → Stock places: add your own places (Locker, Godown…) — each gets its own chip and colour.\nTick many phones at once: press the mouse on a row and drag over the others (Shift+click ticks a range).\nPaste many IMEIs at once in a purchase: copy them (one per line), paste into one IMEI box — every piece gets its own.\nUpdates come inside the app: SellTrack tells you when a new version is out, downloads it, checks it, makes a backup and updates itself.\nEverything from 2.2: edit a sale keeps the same phone, \"Sold to\" on sales, \"Phone returned\" asks where the phone is now, drag ⠿ to move rows, arrow keys everywhere.",
+  "page": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/tag/v2.3.0",
+  "windows": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.3.0/SellTrack-Setup-2.3.0.exe",
+  "mac": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.3.0/SellTrack-2.3.0-Mac-Intel.zip",
+  "files": {
+    "windows": {
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.3.0/SellTrack-Setup-2.3.0.exe",
+      "size": 118964994,
+      "sha256": "eb649d6a95341acf0cb38d822a777f8ce4cf19e5f0a510cf6996545a72bc402a"
+    },
+    "mac": {
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.3.0/SellTrack-2.3.0-Mac-Intel.zip",
+      "size": 150857174,
+      "sha256": "0a32dc15598856fd61ce76b6ffc6f6d21ad3cb97ef7efb998bbc79842d476c50"
+    }
+  },
+  "commit": "c1a0c6eceece479152d3e27d52ade796d0fccc91"
+}
