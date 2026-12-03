@@ -1,21 +1,21 @@
 {
-  "version": "2.4.0",
+  "version": "2.5.0",
   "date": "2026-12-03",
-  "notes": "Invoice from Stock: tick the sold phones (or drag over them) → INVOICE. Every phone becomes its own line with model, colour and IMEI, and the customer is filled in.\nIn an invoice, type a model (e.g. 15 pro max) and SellTrack shows the matching phones from Stock — click one, or tick several and press Add. \"Add from Stock\" opens the full list.\nSame model many times: write it once with Qty 5, then \"Make 5 separate lines\" — or paste 5 IMEIs into one IMEI box and each line gets its own.\nA bar at the bottom of Stock and Record shows how many phones are ticked, with Give phone / Phone returned / Invoice.\nInvoices list: Paid / Due badges, items per invoice, and totals for what is shown.\nSafer: if the data file is ever damaged SellTrack restores the last good copy by itself; saving retries if Windows blocks the file; a screen error no longer closes the app.",
-  "page": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/tag/v2.4.0",
-  "windows": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.4.0/SellTrack-Setup-2.4.0.exe",
-  "mac": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.4.0/SellTrack-2.4.0-Mac-Intel.zip",
+  "notes": "A new look: soft light or charcoal dark (the sun / moon button switches), round buttons on the left for the main pages, and a new Dashboard with this month, the year and profit at a glance. The old green and orange looks are still in Settings → Theme.\nSellTrack on your iPhone: Settings → iPhone → Add iPhone, scan the QR code with the iPhone camera and follow the 2 steps.\nThe iPhone keeps its own copy, so it works at home and in the car without internet: Today, Stock, Reports (Today / 7 days / Month) and Khata.\nBig buttons on the iPhone for Sale, Purchase, Payment and Expense. Entries made away from the shop wait on the iPhone and go into the Day Book when it is back on the shop Wi-Fi.\nNothing goes on the internet and there is no server: the iPhone talks only to this computer, on the shop Wi-Fi, locked with this shop's own certificate and a PIN.\nEvery iPhone entry is added once, can be undone, and shows \"From iPhone\" in History. A phone already sold at the shop is never sold twice.",
+  "page": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/tag/v2.5.0",
+  "windows": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.5.0/SellTrack-Setup-2.5.0.exe",
+  "mac": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.5.0/SellTrack-2.5.0-Mac-Intel.zip",
   "files": {
     "windows": {
-      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.4.0/SellTrack-Setup-2.4.0.exe",
-      "size": 118911666,
-      "sha256": "7414ed3be9204c092560775b922a40efddfcab885d89ddb42f0d4fa9b661f917"
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.5.0/SellTrack-Setup-2.5.0.exe",
+      "size": 119401595,
+      "sha256": "b8a3c6c5f9a837bea90ee22cf4f50585bca97ba110d2378978f5969b529d748c"
     },
     "mac": {
-      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.4.0/SellTrack-2.4.0-Mac-Intel.zip",
-      "size": 150867896,
-      "sha256": "f7418428b5e77b46ef5afd272fbacc1520f69fa6e408b9237fe752f107105bb2"
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.5.0/SellTrack-2.5.0-Mac-Intel.zip",
+      "size": 151498022,
+      "sha256": "d99ea91754b2797a109bda6dfea4710e4813d69d9ecd5382eb121e50f645cf79"
     }
   },
-  "commit": "38ca57d4805e50039aae3bdbd39165f279c32959"
+  "commit": "95ce8b7c599b91493e5eb0f0980c88345ffcac99"
 }
