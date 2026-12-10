@@ -1,21 +1,21 @@
 {
-  "version": "2.6.0",
-  "date": "2026-12-07",
-  "notes": "Bulk sale: tick several phones in one Sale and type a price for each; the total is made for you.\nEvery new sale asks: Full paid, Part paid or Not paid. The unpaid part goes to the customer's Receivable Ledger, and its name can be changed.\nReceivable / Payable entries in the Day Book show the parties while you type, so \"Ali Raza\" never lands in \"Ali\".\nDeleting an entry moves the entries below it up — no more empty half-lines.\nTick phones in Stock or Mobiles Record to see how many of each model, with the total cost.\nR / PA Ledger are now Receivable / Payable Ledger (switch on the left), and Balance Sheet has its own button on the left.",
-  "page": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/tag/v2.6.0",
-  "windows": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.0/SellTrack-Setup-2.6.0.exe",
-  "mac": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.0/SellTrack-2.6.0-Mac-Intel.zip",
+  "version": "2.6.1",
+  "date": "2026-12-10",
+  "notes": "Fix: on some computers SellTrack went back to the trial after a day or two although a License key was entered. The Machine code is now read more carefully, so the key keeps working.",
+  "page": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/tag/v2.6.1",
+  "windows": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.1/SellTrack-Setup-2.6.1.exe",
+  "mac": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.1/SellTrack-2.6.1-Mac-Intel.zip",
   "files": {
     "windows": {
-      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.0/SellTrack-Setup-2.6.0.exe",
-      "size": 119404720,
-      "sha256": "d0020c893f941ee24b414e769595205d8e641523f83ac00d7e09f6730015f6c5"
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.1/SellTrack-Setup-2.6.1.exe",
+      "size": 119370594,
+      "sha256": "3a6c530b258272e2fbd74e5aaa9d4769d7d47fb8e0ad74403b2265b57be5c491"
     },
     "mac": {
-      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.0/SellTrack-2.6.0-Mac-Intel.zip",
-      "size": 151506377,
-      "sha256": "9ad3fe1f1563ac0f491916fc5d5064b546453a97b95e8e4904274ce64a37bc79"
+      "url": "https://github.com/muhammadtayyabadnan-blip/selltrack-updates/releases/download/v2.6.1/SellTrack-2.6.1-Mac-Intel.zip",
+      "size": 151507056,
+      "sha256": "7b1fb3b7e6279f64f88018a91033ba3e523ddcbcf36f74b5fa18c3b43637d08c"
     }
   },
-  "commit": "de6d0bc7b4534b6542f49ddeee4f4748c265793c"
+  "commit": "efbbe2bf1977ae569d0ae92baface972e0fb0e66"
 }
